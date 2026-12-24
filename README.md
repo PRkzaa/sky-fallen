@@ -8,9 +8,9 @@ Feito por **PCD GAMING'S** no Godot 4.8. Versão atual: **Beta 0.1**, para Windo
 
 ## Baixar
 
-1. Abra a aba **Releases**, ao lado direito desta página.
-2. Baixe o arquivo `Sky_Fallen_Beta_0.1.exe`.
-3. Dê dois cliques para jogar. Não precisa instalar.
+### [⬇️ BAIXAR O JOGO (Windows, 271 MB)](https://github.com/PRkzaa/sky-fallen/releases/download/v0.1-beta/Sky_Fallen_Beta_0.1.exe)
+
+Quando terminar, dê dois cliques no arquivo para jogar. Não precisa instalar.
 
 > O Windows pode mostrar um aviso azul, porque o jogo ainda não tem assinatura digital. Clique em **Mais informações** e depois em **Executar assim mesmo**.
 
